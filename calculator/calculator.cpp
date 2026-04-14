@@ -4,14 +4,7 @@
 #include <iostream>
 #include "math.h"
 
-int main()
-{
-	std::cout << "Welcome to the calculator program!" << std::endl;
-
-	return 0;
-}
-
-int standard_math() {
+static void standard_math() {
 	int first_number = 0;
 	int second_number = 0;
 	std::cout << "Hello World!\n";
@@ -48,7 +41,29 @@ int standard_math() {
 	}
 }
 
-int tps_calc() {
+static int tps_calc() {
 	std::cout << "Not implemented";
+	return 0;
+}
+
+int main()
+{
+	int mode = 1;
+	std::cout << "Welcome to the calculator program!" << std::endl;
+	std::cout << "Choose operation mode (standard or tokens per second):" << std::endl;
+	std::cout << "1. Standard Math Operations" << std::endl;
+	std::cout << "2. Tokens Per Second Calculator" << std::endl;
+	std::cin >> mode; // Consume any leading whitespace
+
+	if (mode == 1) {
+		standard_math();
+	}
+	else if (mode == 2) {
+		tps_calc();
+	}
+	else {
+		std::cout << "Invalid mode selected. Please choose either 1 or 2." << std::endl;
+	}
+
 	return 0;
 }
