@@ -29,7 +29,7 @@ int main()
 		result = Math::MathUtils::multiply(first_number, second_number);
 		std::cout << "The product of the two numbers is: " << result << std::endl;
 	} else if (operation == "/") {
-6		try {
+		try {
 			result = Math::MathUtils::divide(first_number, second_number);
 			std::cout << "The quotient of the two numbers is: " << result << std::endl;
 		} catch (const std::invalid_argument& e) {
